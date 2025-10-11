@@ -1,6 +1,6 @@
-Feature: Welcome to cucumber java BDD project
+# Feature: Welcome to cucumber java BDD project
 
-    Scenario Outline: Multiple profile
+#     Scenario Outline: Multiple profile
 
 
-Feature Description
+# Feature Description

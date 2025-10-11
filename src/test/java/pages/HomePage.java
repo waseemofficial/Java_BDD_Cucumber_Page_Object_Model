@@ -30,4 +30,9 @@ public class HomePage extends BrowserDriver {
         driver.findElement(By.linkText(onlineProductsPage_link_LinkText)).click();
     }
 
+    public static void close_browser() throws InterruptedException {
+        Thread.sleep(2000);
+        driver.quit();
+    }
+
 }

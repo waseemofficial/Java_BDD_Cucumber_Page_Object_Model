@@ -1,4 +1,4 @@
-@allure.label.epic:Web
+# @allure.label.epic:Web
 Feature: General View
 
   Scenario: Validate general user is able to view products wihtout logging in
